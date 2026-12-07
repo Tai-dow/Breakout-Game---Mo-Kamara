@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: a387e4d52796dae4e8ea5eea0a505678
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - brickPrefab: {fileID: 3502511449909190633, guid: bf8cd7deb6524aa4092db6f04f44a2c2, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
